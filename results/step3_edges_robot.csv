@@ -1,0 +1,601 @@
+﻿cause_std,effect_std,relationship,frequency,num_papers,top_confidence
+socially assistive robot,quality of life,improves,15,13,medium
+socially assistive robot,loneliness,reduces,11,11,medium
+socially assistive robot,well-being,promotes,10,10,medium
+social robot,loneliness,reduces,8,5,medium
+PARO,agitation,reduces,7,7,high
+robot-assisted activity,depression,reduces,6,6,medium
+socially assistive robot,positive affect,promotes,6,6,medium
+social robot,quality of life,improves,6,6,medium
+social robot,well-being,promotes,6,6,medium
+robot-assisted activity,loneliness,reduces,5,4,medium
+PARO,quality of life,improves,5,4,medium
+socially assistive robot,agitation,reduces,5,5,high
+well-being,well-being,improves,5,3,medium
+socially assistive robot,depression,reduces,5,5,medium
+PARO,mood,improves,5,4,high
+socially assistive robot,acceptance,increases,5,5,medium
+engagement,loneliness,reduces,5,5,high
+PARO,communication,increases,4,3,high
+socially assistive robot,cognitive function,improves,4,4,medium
+robotic pet,quality of life,improves,4,4,high
+PARO,neuropsychiatric symptoms,reduces,4,3,medium
+robot-assisted activity,agitation,reduces,4,4,medium
+socially assistive robot,anxiety,decreases,4,4,medium
+engagement,well-being,improves,4,3,medium
+robot-assisted activity,anxiety,reduces,4,4,medium
+PARO,social interaction,associated_with,4,4,medium
+robotic pet,agitation,reduces,4,4,high
+social interaction,stress,reduces,3,3,medium
+PARO,well-being,improves,3,3,medium
+group robot activity,depression,improves,3,2,high
+socially assistive robot,social interaction,improves,3,3,high
+perceived control,well-being,worsens,3,1,medium
+robotic pet,loneliness,reduces,3,3,high
+engagement,positive affect,predicts,3,3,medium
+engagement,neuropsychiatric symptoms,reduces,3,3,medium
+robotic pet,depression,reduces,3,3,high
+social interaction,well-being,promotes,3,3,medium
+social robot,depression,reduces,3,3,high
+PARO,engagement,increases,3,3,medium
+robotic pet,mood,improves,3,3,medium
+group robot activity,quality of life,increases,3,3,medium
+robot-assisted activity,social interaction,increases,3,3,high
+socially assistive robot,engagement,promotes,3,3,medium
+socially assistive robot,social isolation,reduces,3,3,medium
+robot-assisted activity,quality of life,improves,3,3,medium
+social robot,social engagement,promotes,2,2,high
+PARO,psychosocial benefits,increases,2,2,medium
+engagement,addressing social isolation and loneliness,improves,2,2,high
+engagement,depression,improves,2,2,high
+individual robot activity,loneliness,reduces,2,1,medium
+robot-assisted activity,neuropsychiatric symptoms,promotes,2,2,medium
+PARO,depression,no_effect,2,2,high
+cognitive assistance,quality of life,improves,2,2,medium
+acceptance,perceived usefulness,increases,2,2,medium
+engagement,quality of life,improves,2,2,medium
+PARO,anxiety,no_effect,2,2,high
+MARIO,depression,reduces,2,2,high
+well-being,acceptance,improves,2,2,high
+companion robot,well-being,improves,2,2,high
+robotic pet,social isolation,alleviate,2,2,medium
+socially assistive robot,positive emotional engagement,increases,2,2,high
+social robot,social isolation,reduces,2,2,high
+PARO,nighttime sleep duration,increases,2,2,medium
+socially assistive robot,meaningful engagement with robots,motivating,2,1,high
+social robot,social interaction,improves,2,2,medium
+social robot,sense of meaning,promotes,2,2,medium
+socially assistive robot,mood,improves,2,2,high
+companion robot,loneliness,reduces,2,2,medium
+care robot,quality of life,improves,2,2,high
+PARO interventions,loneliness,improves,2,2,high
+social robot,emotional support,improves,2,2,medium
+social robot,cognitive function,improves,2,2,medium
+quality of life,quality of life,affect,2,1,high
+social interaction,loneliness,reduces,2,2,medium
+animal-assisted intervention,depression,decreases,2,2,high
+animal-assisted intervention,agitation,decreases,2,2,high
+social robot,mental health and wellbeing,improves,2,2,high
+robot-assisted activity,positive affect,increases,2,2,high
+socially assistive robot,reduced loneliness,reduces,2,2,high
+social robot,acceptance,increases,2,2,medium
+robotic pet,positive affect,increases,2,2,medium
+agitation,agitation,increases,2,1,high
+loneliness,depression,associated_with,2,2,high
+assistive technologies,quality of life,improves,2,2,medium
+social robot intervention,loneliness,reduces,2,2,high
+robotic pet,communication and social interaction,associated_with,2,2,medium
+social robot intervention,depression,reduces,2,2,high
+robotic pet,apathy,reduces,2,1,high
+socially assistive robot,pain,reduces,2,2,medium
+engagement,perceived recognition,increases,2,2,medium
+autonomy,well-being,enhances,2,2,high
+robotic pet,well-being,improves,2,2,high
+socially assistive robot,quality of care,improves,2,1,medium
+humanoid robot,quality of life,improves,2,2,high
+PARO,pain,decreases,2,2,medium
+robotic pet,social interaction,promotes,2,2,medium
+group robot activity,engagement,promotes,2,2,high
+social robot interventions,depression,decreases,2,2,medium
+PARO interventions,quality of life,improves,2,2,high
+socially assistive robot,negative emotional expressions,worsens,2,2,medium
+robot-assisted activity,engagement,improves,2,2,high
+socially assistive robot,social participation,promotes,2,1,high
+PARO,positive affect,increases,2,2,high
+MARIO,quality of life,enhances,2,2,high
+socially assistive robot,depressive symptoms,reduces,2,2,high
+PARO,individual robot activity,reduces,2,1,medium
+robot-assisted activity,psychotropic medication usage,reduces,1,1,high
+social robot,addressing social isolation and loneliness,promotes,1,1,high
+PARO interventions,agitation,reduces,1,1,high
+robotic pet,psychosis,decreases,1,1,high
+socially assistive robot,positive response,increases,1,1,medium
+socially assistive robot,improvements in cognitive function,improves,1,1,high
+emotional intelligence in care companion robots,agitation,mitigates,1,1,high
+social interaction,perceived control,decreases,1,1,high
+non-pharmacological interventions,quality of life,improves,1,1,high
+PARO,daytime sleep,decreases,1,1,medium
+PARO,daytime wakefulness,increases,1,1,medium
+social interaction,perceived usefulness,decreases,1,1,high
+socially assistive robot,supporting healthy cognitive and social aging,promotes,1,1,high
+companion robot,agitation,reduces,1,1,high
+engagement with robotic pet,loneliness,reduces,1,1,medium
+engagement with robotic pet,comfort,promotes,1,1,medium
+PARO interventions,depression,improves,1,1,high
+stress,technology acceptance variables,improves,1,1,high
+social interaction,quality of life,improves,1,1,medium
+humanoid robot,engagement,increases,1,1,medium
+reduced number of nocturnal awakenings,quality of life,affect,1,1,high
+robot-assisted activity,quality of the reception service,improves,1,1,medium
+people with dementia,quality of life,associated_with,1,1,high
+companion robot,depression,reduces,1,1,high
+animal-assisted intervention,degree of social interaction,improves,1,1,high
+engagement,attitude toward AAL technology,improves,1,1,high
+socially assistive robot,stress,improves,1,1,medium
+dynamic guidance,social engagement,increases,1,1,medium
+PARO interventions,well-being,improves,1,1,high
+social isolation,cognitive impairment,associated_with,1,1,high
+loneliness,potential usefulness of a robot,associated_with,1,1,medium
+social interaction,anxiety,increases,1,1,high
+robot-assisted activity,well-being,promotes,1,1,medium
+humanoid robot,well-being,increases,1,1,medium
+socially assistive robot,design preferences,improves,1,1,medium
+institutionalization,barriers to well-being,influences,1,1,medium
+communication,agitation,reduces,1,1,high
+animal-assisted intervention,quality of life,improves,1,1,medium
+engagement,perceived usefulness,improves,1,1,high
+individual robot activity,quality of life,decreases,1,1,high
+minor hepatectomy,quality of life,decreases,1,1,high
+institutionalization,quality of life,increases,1,1,high
+patient age,quality of life,increases,1,1,high
+use of PARO,negative affect,decreases,1,1,high
+use of PARO,positive affect,increases,1,1,high
+design ideas for socially facilitative robots,social connections,facilitates,1,1,medium
+participatory design methods,engagement in creative critical thinking,promotes,1,1,medium
+social technology,quality of older adults' social lives,improves,1,1,high
+social robot intervention,quality of life,improves,1,1,high
+PARO,daytime physical activity,reduces,1,1,medium
+PARO,daytime step count,reduces,1,1,medium
+animal-assisted intervention,autonomy,improves,1,1,medium
+animal-assisted intervention,neuropsychiatric symptoms,improves,1,1,medium
+non-facilitated meaningful activities,quality of life,improves,1,1,medium
+social robot intervention,cognitive function,improves,1,1,high
+robot-assisted activity,psychological well-being,improves,1,1,high
+people with dementia,improvement in social interactions,increases,1,1,medium
+older adults,improvement in social interactions,increases,1,1,medium
+social robot,family relationships,enhances,1,1,medium
+engagement,diversifying daily activities,improves,1,1,medium
+social robot interventions,health outcomes,associated_with,1,1,medium
+social robot interventions,behavioral outcomes,associated_with,1,1,medium
+social robot interventions,cognitive status,no_effect,1,1,medium
+social robot interventions,emotional stress,reduces,1,1,medium
+humanoid robot,mood,improves,1,1,high
+PARO,patient engagement,improves,1,1,medium
+empathic Ryan,users' perception of engagement and likability,increases,1,1,high
+empathic Ryan,users' reported face-scale mood measurement,improves,1,1,high
+individual robot activity,HSC discharge,increases,1,1,high
+individual robot activity,90-day readmission,decreases,1,1,high
+social interaction,90-day readmission,no_effect,1,1,high
+presence of a dog,reducing agitation,reduces,1,1,medium
+non-facilitated meaningful activities,engagement,increases,1,1,medium
+non-facilitated meaningful activities,positive affect,increases,1,1,medium
+non-facilitated meaningful activities,well-being,improves,1,1,medium
+non-facilitated meaningful activities,agitation,reduces,1,1,medium
+social interaction,agitation,reduces,1,1,medium
+communication,perceived control,builds,1,1,medium
+communication,experience of communication with the robot,positively influences,1,1,medium
+MARIO companion robot,social activity,increases,1,1,medium
+MARIO companion robot,social isolation,reduces,1,1,medium
+social robot,cognitive stimulation,promotes,1,1,high
+group robot activity,positive affect,increases,1,1,high
+robotic pet,social and emotional experiences,activates,1,1,medium
+perceived companionship,meaningfulness and usefulness,weaker correlation with,1,1,medium
+institutionalization,desire for social connection,influences,1,1,medium
+institutionalization,sources of happiness,influences,1,1,medium
+PARO,people with dementia,associated_with,1,1,medium
+life satisfaction,adoption of the robot,increases,1,1,medium
+acceptance,well-being,promotes,1,1,medium
+robotic pet,meaningful engagement with robots,associated_with,1,1,medium
+engagement,psychosocial support,provides,1,1,high
+perceived companionship,well-being,increases,1,1,high
+social interaction,facilitate communication and social connections,promotes,1,1,medium
+social isolation,benefit,increases,1,1,medium
+engagement,perceived control,improves,1,1,high
+engagement,belief changes,associated_with,1,1,medium
+care robot,positive affect,increases,1,1,medium
+robot functionality,quality time with residents,promotes,1,1,medium
+robotic pet,provide pleasure and interest,associated_with,1,1,low
+engagement,promoting social behavior,promotes,1,1,medium
+social interaction,behavioral intention to use,decreases,1,1,high
+communication,quality of care,promotes,1,1,medium
+engagement,use of pro re nata medications,reduces,1,1,high
+robot-assisted activity,emotional response,increases,1,1,high
+social interaction,feelings of blame towards others,reduces,1,1,high
+social interaction,acceptance of caregiving roles,increases,1,1,high
+social interaction,perceived emotional support,increases,1,1,high
+facial expressions,pain assessment,associated_with,1,1,medium
+PARO,emotional distress,relieving,1,1,medium
+PARO,social bonds,bridging,1,1,medium
+social interaction,mood,improves,1,1,high
+privacy,autonomy,associated_with,1,1,medium
+socially assistive robot,positive influence on clients,improves,1,1,medium
+social robot interventions,agitation,decreases,1,1,medium
+social robot interventions,social interaction,increases,1,1,medium
+social robot interventions,engagement,increases,1,1,medium
+social robot interventions,emotional state,improves,1,1,medium
+social robot interventions,quality of life,improves,1,1,medium
+social robot,quality of care,no_effect,1,1,high
+care robot,group robot activity,associated_with,1,1,medium
+robotic pet,treatment of terminal restlessness,improves,1,1,medium
+customized adaptive verbal behavior,cognitive stimulation,improves,1,1,medium
+robot behaviors,positive affect,promotes,1,1,medium
+PARO,health outcomes,reduces,1,1,high
+robot implementation,professional development,associated_with,1,1,medium
+robot implementation,meaningfulness and usefulness,associated_with,1,1,medium
+robot implementation,work atmosphere,associated_with,1,1,medium
+robotic presence,social interaction,promotes,1,1,medium
+robot use,well-being,associated_with,1,1,medium
+cognitive function,enjoyment of participants,improves,1,1,medium
+socially assistive robot,engagement and acceptance,increases,1,1,medium
+cognitive function,loneliness,reduces,1,1,medium
+engAGE platform,social engagement,increases,1,1,medium
+robot-assisted activity,reduction of negative affectivity in agitated patients,reduces,1,1,medium
+social interaction,enhanced human-to-human engagement,improves,1,1,medium
+care robot,emotional needs of residents,improves,1,1,medium
+Pepper robot,social engagement,increases,1,1,medium
+human-robot interaction,acceptance of social robots,improves,1,1,medium
+socially assistive robot,social engagement,promotes,1,1,medium
+engagement,reduced caregiver burden,reduces,1,1,medium
+robot functions,acceptance,associated_with,1,1,medium
+care robot,facial expressions,improves,1,1,medium
+robotic assistance,mitigate social isolation,promotes,1,1,medium
+social isolation,reduced well-being,associated_with,1,1,high
+robot responsiveness,user communication modalities,moderates,1,1,medium
+social interaction,quality of social interaction,improves,1,1,medium
+circadian modulation light therapy,reduced nocturnal awakenings,reduces,1,1,medium
+low-dose orexin receptor antagonists (lemborexant),quality of life,improves,1,1,medium
+anxiety,quality of life,improves,1,1,medium
+robot-assisted activity,depressive symptoms,improves,1,1,medium
+social interaction,quality of care,improves,1,1,medium
+duration of the intervention,improvement in depression,associated_with,1,1,medium
+participant comfort and confidence,quality of life,increases,1,1,medium
+engagement with the social robot Pepper,autonomy,increases,1,1,medium
+social interaction,apathy,mitigates,1,1,medium
+human-robot interaction,acceptance,improves,1,1,medium
+socially assistive robot,apathy,reduces,1,1,medium
+robotic pet,social connectedness,increases,1,1,high
+referential gaze from a robot,anthropomorphism,associated_with,1,1,medium
+referential gaze from a robot,task performance,improves,1,1,medium
+cognitive impairment,quality of life,worsens,1,1,high
+loneliness,cognitive impairment,associated_with,1,1,high
+social interaction,body gestures,increases,1,1,medium
+attachment to robot,barriers to adoption,increases,1,1,medium
+emotional alignment,cognitive health,promotes,1,1,medium
+well-being,engagement,associated_with,1,1,medium
+robotic pet,companionship,promotes,1,1,medium
+engagement with the social robot Pepper,engagement,increases,1,1,medium
+cognitive function,cognitive function,improves,1,1,medium
+engAGE platform,quality of life,improves,1,1,medium
+context of use and population,well-being,moderates,1,1,medium
+socially assistive robot,psychosocial well-being,promotes,1,1,medium
+offspring-like voices,acceptance of social robots,increases,1,1,medium
+socially assistive robot,reduced depressive symptoms,improves,1,1,high
+social robot,therapeutic tool,promotes,1,1,medium
+positive affect,social interaction,increases,1,1,medium
+psychosocial needs,acceptance,moderates,1,1,medium
+companion robot,psychosocial needs fulfillment,promotes,1,1,medium
+engagement with robotic pet,study outcomes,associated_with,1,1,medium
+humanoid robot,positive emotional engagement,increases,1,1,high
+robotic pet,cognitive status,improves,1,1,medium
+robot-assisted activity,engagement in the activity,improves,1,1,medium
+robot-assisted activity,acceptance,increases,1,1,medium
+robot-assisted activity,perceived usefulness,increases,1,1,medium
+deficiency in natural language processing AI development,engagement in compassionate communication,worsens,1,1,medium
+communication,effective expression of compassionate communication,improves,1,1,medium
+PARO,perceived usefulness,associated_with,1,1,medium
+social interaction,acceptance of social robots,moderates,1,1,medium
+social interaction,technology use,promotes,1,1,medium
+humanoid robot,depressive symptoms,reduces,1,1,high
+individual robot activity,agitation,improves,1,1,high
+PARO interventions,social and emotional responses,promotes,1,1,medium
+robot interventions,agitation,decreases,1,1,high
+robot interventions,anxiety,decreases,1,1,high
+robotic intentionality,cognitive function,increases,1,1,medium
+human-robot interaction,engagement,increases,1,1,medium
+socially assistive robot,personalization of services,supports,1,1,medium
+care robot,the course and meaning of the interaction,mediates,1,1,medium
+quality of life,depression,reduces,1,1,high
+PARO,cognitive impairment,improves,1,1,high
+socially assistive robot,pain assessment,improves,1,1,medium
+perceived control,quality of care,improves,1,1,medium
+social context,acceptance of social robots,mediates,1,1,medium
+social robot,psychosocial burden,reduces,1,1,high
+engagement with PARO,psychological benefits,promotes,1,1,medium
+Pepper robot,robot-assisted activity,promotes,1,1,medium
+PARO interventions,depressive symptoms,reduces,1,1,high
+companion robot,enhancing the physical and emotional well-being,improves,1,1,high
+PARO,use of pain medications,reduces,1,1,high
+PARO,use of psychoactive medications,reduces,1,1,high
+PARO,stress,decreases,1,1,high
+robotic pet,engagement,improves,1,1,medium
+humanoid robot,stress,decreases,1,1,medium
+humanoid robot,depression,decreases,1,1,medium
+humanoid robot,loneliness,reduces,1,1,high
+socially assistive robot,usability scores,improves,1,1,high
+acceptance,acceptance,increases,1,1,high
+socially assistive robot,reducing loneliness,promotes,1,1,high
+robotic pet,mental health and wellbeing,improves,1,1,high
+socially assistive robot,adjusted purpose,promotes,1,1,medium
+socially assistive robot,therapeutic effects,associated_with,1,1,medium
+autonomy,quality of life,associated_with,1,1,medium
+Pepper robot,monitoring safety and medication use,promotes,1,1,medium
+Pepper robot,promoting activities and social interactions,promotes,1,1,medium
+robot-assisted activity,psychosocial wellbeing of residents living with dementia,supports,1,1,medium
+robotic pet,well-being of people living with dementia,improves,1,1,medium
+socially assistive robot,caregiver burden,reduces,1,1,high
+cultural competence,health outcomes,improves,1,1,medium
+culturally competent social robots,health outcomes,improves,1,1,medium
+social isolation,age-adjusted death rate of colorectal cancer,decreases,1,1,high
+social isolation,age-adjusted incidence rate of colorectal cancer,decreases,1,1,high
+social isolation,proportion of individuals who had screening endoscopy for colorectal cancer,increases,1,1,high
+social isolation,age-adjusted death rate for breast cancer,decreases,1,1,high
+social isolation,age-adjusted incidence of breast cancer,increases,1,1,high
+social isolation,proportion of women aged 40 years or older who had a screening mammogram,increases,1,1,high
+assistive technologies,autonomy,promotes,1,1,medium
+care robot,interaction between elderly and emotional robots,improves,1,1,medium
+perceived risk,emotion,decreases,1,1,medium
+group robot activity,increased social interactions,promotes,1,1,high
+social interaction,adherence to robot use,associated_with,1,1,medium
+socially assistive robot,better support individuals with ADRD to live independently,improves,1,1,medium
+remote video communication,support individuals with MCI or ADRD,promotes,1,1,medium
+social robot,decrease caregiver burden,reduces,1,1,high
+care robot,health outcomes,promotes,1,1,medium
+care robot,perceived companionship,associated_with,1,1,medium
+cost and accessibility considerations,well-being,promotes,1,1,medium
+social robot,dignity,promotes,1,1,medium
+prejudicial views toward Paro users,dignity,worsens,1,1,medium
+PARO,dignity,worsens,1,1,medium
+care robot,depression,reduces,1,1,high
+repetitive dialogue or mismatched expectations,disengagement from robot,worsens,1,1,high
+attachment to robot,adherence to robot use,associated_with,1,1,medium
+communication,adherence to robot use,associated_with,1,1,medium
+robot-assisted activity,mitigate social isolation,promotes,1,1,medium
+PARO,sense of self,promotes,1,1,medium
+communication,emotional engagement,increases,1,1,high
+engagement,mitigate loneliness,reduces,1,1,high
+social robot,autonomy,promotes,1,1,medium
+social robot,companionship,promotes,1,1,medium
+social robot interventions,loneliness,decreases,1,1,high
+negative evaluation of SAR use,disappointing assimilation process,worsens,1,1,medium
+enjoying using the SAR,successful assimilation process,promotes,1,1,medium
+engagement,positive user experience,increases,1,1,medium
+robot-assisted activity,fall risk,reduces,1,1,medium
+robot-assisted activity,perceived control,increases,1,1,medium
+robot-assisted activity,perceived companionship,improves,1,1,medium
+robot-assisted activity,improvement,increases,1,1,medium
+plush toy,agitation,reduces,1,1,medium
+socially assistive robot,activities of daily living,improves,1,1,medium
+PARO,social connection,facilitates,1,1,medium
+socially assistive robot,enhanced engagement,improves,1,1,high
+social robotics,psychological well-being,improves,1,1,high
+robot-assisted activity,mental health support,promotes,1,1,medium
+facial expressions,engagement in human-robot interaction,improves,1,1,medium
+human-robot interaction,mental health support,promotes,1,1,medium
+entertaining effects of robots,quality of life,improves,1,1,medium
+socially assistive robot,health outcomes,improves,1,1,high
+socially assistive robot,institutionalization,potentially delays,1,1,medium
+monitoring systems,quality of life,associated_with,1,1,medium
+perception of the robot,older adults,associated_with,1,1,medium
+robotic functions,perceived recognition,associated_with,1,1,medium
+robotic role,perceived recognition,associated_with,1,1,medium
+use of companion robots,agitation,reduces,1,1,high
+use of companion robots,loneliness,reduces,1,1,high
+use of companion robots,depression,reduces,1,1,high
+depression,loneliness,associated_with,1,1,high
+engagement,social interaction,promotes,1,1,high
+participatory arts and social robotics,psychological well-being,improves,1,1,high
+social robot,communication,facilitates,1,1,medium
+anthropomorphism,emotional support,promotes,1,1,medium
+PARO,quality of care,promotes,1,1,high
+PARO,social engagement,improves,1,1,high
+robot-assisted activity,cognitive function,improves,1,1,high
+social robot,perceived companionship,promotes,1,1,medium
+socially assistive robot,perceived loneliness,reduces,1,1,high
+communication,enjoyment of participants,increases,1,1,high
+communication,interaction between elderly and emotional robots,increases,1,1,high
+robot-assisted activity,quality of human-robot interaction,associated_with,1,1,medium
+socially assistive robot,suitability to support social interaction,improves,1,1,medium
+open-minded users,social interaction,increases,1,1,medium
+social interaction,better alignment with lived experiences and needs,promotes,1,1,medium
+people with dementia,enhanced relevance and usability of social robots,improves,1,1,high
+humanoid robot,caregiver distress,reduces,1,1,medium
+robotic pet,social engagement,improves,1,1,high
+robotic pet,neuropsychiatric symptoms,reduces,1,1,high
+care robot,well-being,improves,1,1,medium
+social interaction,health outcomes,improves,1,1,medium
+ElliQ,quality of life,improves,1,1,medium
+ElliQ,loneliness,reduces,1,1,medium
+Pepper robot,administering the MMSE,improves,1,1,medium
+social robot,care robot,associated_with,1,1,medium
+engagement,engagement,promotes,1,1,medium
+socially assistive robot,dignity,promotes,1,1,medium
+robotic pet,supporting relational and person-centered care,improves,1,1,medium
+care robot,value placed on care robots,improves,1,1,high
+care robot,perceived comfort levels with care robots,increases,1,1,high
+social robot interventions,depressive symptoms,reduces,1,1,medium
+social context,acceptance,promotes,1,1,medium
+robot,loneliness,decreases,1,1,high
+MARIO,resilience,enhances,1,1,high
+MARIO,social connectedness,enhances,1,1,high
+MARIO,loneliness,reduces,1,1,high
+social interaction,meaningful engagement with robots,promotes,1,1,high
+privacy protection and control over learned data,dignity,promotes,1,1,medium
+socially assistive robot,perceived companionship,promotes,1,1,high
+participatory design with older adults,personalization of services,improves,1,1,medium
+perceived companionship,social and emotional support,associated_with,1,1,medium
+companion robot,mitigate loneliness,promotes,1,1,high
+Pepper robot,enabling 'doubt removal',improves,1,1,medium
+Pepper robot,reminding the user of health-related tasks,improves,1,1,medium
+Pepper robot,perceived control,improves,1,1,medium
+Pepper robot,social interaction,promotes,1,1,medium
+robotic pet,anxiety,reduces,1,1,high
+personalized robot interaction,reducing loneliness,improves,1,1,medium
+engagement,social functions rating,increases,1,1,high
+robot,mood,improves,1,1,high
+perceived companionship,improving quality of life,promotes,1,1,medium
+providing engaging and meaningful activities,improving quality of life,promotes,1,1,medium
+enhancing social connections,improving quality of life,promotes,1,1,medium
+robot-assisted activity,improving quality of life,promotes,1,1,medium
+robot-assisted activity,improving agitation,promotes,1,1,medium
+robot-assisted activity,improving depression,promotes,1,1,medium
+robotic pet,reducing agitation,reduces,1,1,high
+robotic pet,improving mood,increases,1,1,high
+robotic pet,human-robot interaction,increases,1,1,medium
+robotic pet,negative emotional expressions,increases,1,1,medium
+PARO,positive emotional engagement,increases,1,1,high
+robot,social interaction,facilitates,1,1,high
+robot,agitation,reduces,1,1,high
+robot,perceived companionship,increases,1,1,high
+personalized robot interaction,reducing depression,improves,1,1,medium
+PARO interventions,psychotropic medication usage,reduces,1,1,high
+PARO interventions,NPS,reduces,1,1,high
+PARO interventions,social interaction,improves,1,1,high
+PARO interventions,positive affect,improves,1,1,high
+group robot activity,loneliness,improves,1,1,medium
+group robot activity,well-being,increases,1,1,medium
+culturally competent social robots,psychological well-being,improves,1,1,medium
+cognitive impairment,response to Paro,associated_with,1,1,medium
+PARO,communication and social interaction,improves,1,1,medium
+PARO,facial expressions,improves,1,1,medium
+robotic pet,well-being outcomes,associated_with,1,1,medium
+robotic pet,perceived companionship,associated_with,1,1,medium
+robotic pet,psychosocial health,improves,1,1,medium
+humanoid robot,neuropsychiatric symptoms,reduces,1,1,medium
+removal of Kabochan,neuropsychiatric symptoms,increases,1,1,medium
+institutionalization,attitude toward AAL technology,associated_with,1,1,medium
+robot,autonomy,promotes,1,1,medium
+effort expectancy,emotion,increases,1,1,medium
+performance expectancy,emotion,increases,1,1,medium
+familiarity,perceived risk,decreases,1,1,medium
+socially assistive robot,perceived usefulness,increases,1,1,medium
+PARO,overall neuropsychiatric symptoms,no_effect,1,1,high
+PARO,cognitive function,no_effect,1,1,high
+engagement,psychotropic medication usage,reduces,1,1,medium
+engagement,biopsychological conditions,improves,1,1,medium
+socially assistive robot,reduce stigma around social robot use,promotes,1,1,medium
+engagement,communication,improves,1,1,medium
+robot,ethical issues,associated_with,1,1,medium
+robot,requirements of the elderly,associated_with,1,1,medium
+robot,user characteristics,associated_with,1,1,medium
+robotic pet,perceived control,stimulates,1,1,medium
+co-creation process,effective interaction,improves,1,1,medium
+robotic pet,feelings of care,induces,1,1,medium
+robotic pet,positive emotional engagement,increases,1,1,medium
+robot-assisted activity,human-robot interaction,increases,1,1,medium
+robotic system,social engagement,promotes,1,1,medium
+socially assistive robot,improvement in cognitive function,improves,1,1,high
+socially assistive robot,reduction in the depression score,reduces,1,1,high
+engagement,PARO,associated_with,1,1,medium
+engagement,improvement in mood,increases,1,1,medium
+realizing that social robots might have to be used,discussed some advantages for certain groups,promotes,1,1,medium
+rejection of Pepper,perceived social support,associated_with,1,1,medium
+socially assistive robot,older adults,improves,1,1,medium
+socially assistive robot,use patterns,associated_with,1,1,medium
+socially assistive robot,user needs,associated_with,1,1,medium
+real-time interaction,attachment to robot,promotes,1,1,medium
+robotic functions,engagement in dialogue,increases,1,1,medium
+robot therapy,social interaction,increases,1,1,high
+emotional support,well-being,improves,1,1,medium
+social robot,apathy,reduces,1,1,medium
+engagement,users' attention during engagement,increases,1,1,medium
+socially assistive robot,attachment to robot,establishes,1,1,high
+socially assistive robot,users physically and mentally active,promotes,1,1,high
+robotic pet,medication use,reduces,1,1,high
+Pepper robot,acceptance,associated_with,1,1,medium
+Pepper robot,depressive symptoms,no_effect,1,1,high
+Pepper robot,quality of life,no_effect,1,1,high
+Pepper robot,caregiver burden,no_effect,1,1,high
+acceptance,willingness to learn to operate the robot,associated_with,1,1,medium
+acceptance,social functions rating,associated_with,1,1,medium
+attachment to robot,well-being,worsens,1,1,medium
+concerns about technical reliability,well-being,worsens,1,1,medium
+psychosocial interventions,quality of life,improves,1,1,high
+robotic interaction,quality of life,improves,1,1,medium
+psychosocial interventions,well-being,promotes,1,1,high
+assistive technologies,loneliness,associated_with,1,1,medium
+robotic pet,creativity,increases,1,1,medium
+robotic pet,acceptance,promotes,1,1,medium
+robot-assisted activity,communication and social interaction,improves,1,1,high
+cold robot behavior,"evaluations of intelligence, safety, and desirability to use",increases,1,1,high
+narcissistic rivalry,perceived recognition,reduces,1,1,high
+perceived recognition,robot evaluations,improves,1,1,high
+narcissistic admiration,perceived recognition,increases,1,1,high
+"concerns around autonomy, privacy, and naturalness of the interaction",design for user concerns,associated_with,1,1,medium
+concerns around surveillance,perceived social support,decreases,1,1,medium
+acceptance,certainty of attitudes towards robot engagement,increases,1,1,medium
+robot interactions for connecting with others,well-being,promotes,1,1,medium
+socially assistive robot,cognitive monitoring,promotes,1,1,medium
+robot therapy,agitation,reduces,1,1,high
+Pepper robot,quality of older adult care,increases,1,1,medium
+robot groups,improvement in apathy,improves,1,1,medium
+agitation,engagement,promotes,1,1,medium
+engagement,social engagement,increases,1,1,medium
+MARIO,perceived social support,no_effect,1,1,medium
+well-being,medication use,improves,1,1,medium
+robot-assisted activity,predict the results of standardized cognitive tests,improves,1,1,medium
+human-robot interaction,feasibility for MCI identification,promotes,1,1,medium
+ethical/societal issues,acceptance,worsens,1,1,medium
+social isolation,acceptance,worsens,1,1,medium
+anxiety,acceptance,worsens,1,1,medium
+social interaction,robot adoption,promotes,1,1,medium
+direct experience with the robot,acceptance,no_effect,1,1,medium
+neuropsychiatric symptoms,improvement,improves,1,1,medium
+NAO robot,cognitive function,declines,1,1,medium
+robot-assisted activity,engagement in cognitive exercises,holds promise for,1,1,high
+cognitive impairment,positive affect,promotes,1,1,medium
+robot-assisted activity,positive user experience,improves,1,1,high
+place of residence,perceived risk,increases,1,1,medium
+place of residence,perceived recognition,increases,1,1,medium
+socially assistive robot,sustained engagement,promotes,1,1,medium
+companion robot,enjoying conversations,promotes,1,1,medium
+companion robot,psychological benefits,associated_with,1,1,medium
+companion robot,reduced loneliness,reduces,1,1,high
+companion robot,reduced depression,reduces,1,1,high
+companion robot,reduced agitation,reduces,1,1,high
+robot's applications,meaningfulness and usefulness,promotes,1,1,high
+robot's applications,agitation,prevents,1,1,high
+new solutions to increase independence,quality of life,improves,1,1,high
+Pepper robot,rehabilitation,improves,1,1,medium
+agitation and cognitive impairment,engagement,promotes,1,1,medium
+robotic care,quality of life,improves,1,1,medium
+PARO,improvement in social interactions,improves,1,1,high
+social interaction,acceptance,associated_with,1,1,medium
+PARO,reduction of challenging behaviours,reduces,1,1,high
+PARO,improvement,improves,1,1,high
+social context,personalization of services,promotes,1,1,medium
+social robot,engagement,increases,1,1,high
+PARO interventions,added value for the care provided,improves,1,1,medium
+social robot,staff motivation,renewed,1,1,medium
+social robot,mood,improves,1,1,medium
+social robot,emotional engagement,increases,1,1,medium
+minimally invasive resection rectopexy,pain,reduces,1,1,high
+minimally invasive resection rectopexy,constipation,reduces,1,1,high
+minimally invasive resection rectopexy,quality of life,improves,1,1,high
+perceived control,acceptance,promotes,1,1,medium
+socially assistive robot,sustained benefit,promotes,1,1,medium
+well-being,autonomy,promotes,1,1,high
+socially assistive robot,communication,increases,1,1,medium
+demographic and health-related factors,acceptance of care robots,associated_with,1,1,medium
+acceptance,acceptance of care robots,increases,1,1,high
+perceived control,acceptance of care robots,increases,1,1,high
+human-robot interaction,autonomy,promotes,1,1,medium
+companion robot,quality of life,improves,1,1,high
+robotic pet,satisfaction,increases,1,1,medium
+robotic pet,benefit,associated_with,1,1,medium
+robotic pet,psychosocial well-being,promotes,1,1,medium
+non-pharmacological interventions using information and communication technologies,agitation,reduces,1,1,high
+non-pharmacological interventions using information and communication technologies,overall neuropsychiatric symptoms,reduces,1,1,high
+non-pharmacological interventions using information and communication technologies,depression,reduces,1,1,high
+social robot,perceived social support,increases,1,1,medium
+engagement,depressive symptoms,improves,1,1,medium
+PARO,apathy,reduces,1,1,medium

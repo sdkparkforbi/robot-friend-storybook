@@ -1,0 +1,26 @@
+﻿score,head,relation,tail
+18.43549156188965,social interaction,facilitates,feelings of blame towards others
+10.81116771697998,agitation,stimulates,experience of communication with the robot
+10.720264434814453,agitation,stimulates,interaction between elderly and emotional robots
+10.243813514709473,agitation,stimulates,adherence to robot use
+9.09475040435791,agitation,prevents,quality of care
+8.938201904296875,agitation,stimulates,quality of care
+8.836411476135254,depression,no_effect,non-pharmacological interventions
+8.813824653625488,social interaction,facilitates,perceived recognition
+8.791496276855469,Pepper robot,stimulates,promoting activities and social interactions
+8.753641128540039,social robot,activates,social and emotional experiences
+8.639884948730469,agitation,prevents,meaningfulness and usefulness
+8.575105667114258,well-being,worsens,acceptance
+8.575105667114258,acceptance,worsens,well-being
+8.481191635131836,depression,reduces,emotional stress
+8.348411560058594,agitation,reduces,emotional stress
+8.340527534484863,depression,facilitates,pain
+8.277423858642578,depression,no_effect,robotic interaction
+8.276973724365234,depression,no_effect,robotic care
+8.259817123413086,quality of life,no_effect,non-pharmacological interventions
+8.244884490966797,depression,no_effect,minor hepatectomy
+8.228364944458008,social interaction,facilitates,communication
+8.22470760345459,depression,no_effect,people with dementia
+8.219289779663086,depression,no_effect,low-dose orexin receptor antagonists (lemborexant)
+8.19859504699707,depression,no_effect,increased social interactions
+8.172045707702637,well-being,prevents,agitation
