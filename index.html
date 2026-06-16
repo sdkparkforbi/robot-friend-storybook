@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🦭 로봇 친구는 할머니를 행복하게 할까? — 어린이 과학 그림책</title>
+<meta name="description" content="로봇이 할머니를 행복하게 할까, 외롭게 할까? 수천 편의 논문을 거미줄로 엮고 AI 탐정 '게이티드'가 비밀을 푸는 진짜 과학 이야기. 초등학생도 이해하는 그림책!">
+<meta property="og:title" content="🦭 로봇 친구는 할머니를 행복하게 할까?">
+<meta property="og:description" content="AI 탐정 '게이티드'와 함께 떠나는 진짜 과학 모험! 수천 편의 논문을 거미줄로 엮어 비밀을 풀어요.">
+<meta property="og:image" content="thumbnail.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦭</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --jua:'Jua',sans-serif; --gaegu:'Gaegu',cursive;
+    --ink:#3a2e2a; --pink:#ff8fab; --blue:#5fb0ff; --green:#37c98a;
+    --yellow:#ffe169; --purple:#b692ff; --red:#ff6b5e;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{font-family:var(--jua); color:var(--ink); background:#fff7f0; line-height:1.7;
+    overflow-x:hidden;}
+  /* progress bar */
+  #bar{position:fixed; top:0; left:0; height:7px; width:0%;
+    background:linear-gradient(90deg,var(--pink),var(--yellow),var(--green),var(--blue));
+    z-index:999; transition:width .1s;}
+  /* scenes */
+  .scene{min-height:96vh; display:flex; flex-direction:column; justify-content:center;
+    align-items:center; padding:64px 20px; position:relative;}
+  .inner{max-width:760px; width:100%;}
+  .scene:nth-child(odd){background:linear-gradient(180deg,#fff7f0,#ffeef6);}
+  .scene:nth-child(even){background:linear-gradient(180deg,#eef7ff,#f0fff8);}
+  .badge{display:inline-block; background:#fff; border:3px solid var(--ink);
+    border-radius:30px; padding:4px 18px; font-size:1rem; box-shadow:3px 3px 0 var(--ink);
+    margin-bottom:20px;}
+  h2{font-size:2.1rem; line-height:1.3; margin-bottom:18px; text-shadow:2px 2px 0 #fff;}
+  .narr{font-family:var(--gaegu); font-weight:700; font-size:1.5rem; color:#4a3f3a; margin:14px 0;}
+  .big{font-size:5.5rem; text-align:center; margin:10px 0; line-height:1.1;
+    animation:float 3s ease-in-out infinite; filter:drop-shadow(3px 6px 4px rgba(0,0,0,.15));}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+  .row{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; font-size:4rem; margin:8px 0;}
+  /* dialogue bubbles */
+  .talk{display:flex; align-items:flex-start; gap:12px; margin:16px 0;}
+  .talk.right{flex-direction:row-reverse;}
+  .ava{font-size:3rem; flex:0 0 auto; animation:float 4s ease-in-out infinite;}
+  .bub{background:#fff; border:3px solid var(--ink); border-radius:20px; padding:12px 18px;
+    font-family:var(--gaegu); font-weight:700; font-size:1.4rem; position:relative;
+    box-shadow:4px 4px 0 rgba(0,0,0,.12); max-width:78%;}
+  .who{display:block; font-family:var(--jua); font-size:.95rem; color:var(--pink); margin-bottom:3px;}
+  .talk.right .who{color:var(--blue);}
+  /* term box (사각 박스) */
+  .term{background:var(--yellow); border:3px dashed #c79a00; border-radius:14px;
+    padding:16px 20px; margin:22px auto; max-width:600px; box-shadow:5px 5px 0 rgba(0,0,0,.1);
+    transform:rotate(-1deg);}
+  .term .tt{font-size:1.25rem; color:#8a6d00; margin-bottom:6px;}
+  .term .td{font-family:var(--gaegu); font-weight:700; font-size:1.3rem; color:#5a4a10;}
+  /* cards / resources */
+  .card{background:#fff; border:3px solid var(--ink); border-radius:18px; padding:18px 22px;
+    margin:14px 0; box-shadow:5px 5px 0 rgba(0,0,0,.12); text-align:left;}
+  .card h3{font-size:1.3rem; margin-bottom:10px;}
+  .card a{display:inline-block; color:#2a6fd6; font-family:var(--gaegu); font-weight:700;
+    font-size:1.2rem; text-decoration:none; margin:4px 0; word-break:break-all;}
+  .card a:hover{color:var(--red); text-decoration:underline;}
+  .pill{display:inline-block; background:var(--green); color:#fff; border-radius:20px;
+    padding:2px 12px; font-size:.9rem; margin-right:6px;}
+  /* cover */
+  #cover{background:radial-gradient(circle at 30% 20%,#ffd6e8,transparent 60%),
+    radial-gradient(circle at 80% 70%,#cfe8ff,transparent 55%),
+    linear-gradient(160deg,#fff1c9,#ffe0ef 60%,#d8f0ff); text-align:center;}
+  #cover h1{font-size:3rem; line-height:1.25; text-shadow:3px 3px 0 #fff, 6px 6px 0 rgba(255,143,171,.4);}
+  #cover .sub{font-family:var(--gaegu); font-weight:700; font-size:1.6rem; color:#6a5; margin-top:12px;}
+  .cast{font-size:3.6rem; margin:24px 0; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
+  .cast span{animation:float 3s ease-in-out infinite;}
+  .cast span:nth-child(2){animation-delay:.3s} .cast span:nth-child(3){animation-delay:.6s}
+  .cast span:nth-child(4){animation-delay:.9s} .cast span:nth-child(5){animation-delay:1.2s}
+  .btn{display:inline-block; background:var(--pink); color:#fff; font-family:var(--jua);
+    font-size:1.4rem; padding:14px 34px; border-radius:40px; border:3px solid var(--ink);
+    box-shadow:5px 5px 0 var(--ink); text-decoration:none; margin-top:18px; cursor:pointer;}
+  .btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 var(--ink);}
+  .scroll-hint{margin-top:26px; font-size:1.8rem; animation:float 1.6s ease-in-out infinite;}
+  /* fact / drama callout */
+  .drama{background:#fff; border:4px solid var(--red); border-radius:18px; padding:18px 22px;
+    margin:18px auto; max-width:640px; box-shadow:6px 6px 0 rgba(255,107,94,.3);}
+  .drama .lab{color:var(--red); font-size:1.1rem;}
+  .real{background:#e7fff2; border:3px solid var(--green); border-radius:16px;
+    padding:16px 20px; margin:18px auto; max-width:640px;}
+  .real .lab{color:#159b63; font-size:1.05rem;}
+  .num{font-family:var(--jua); font-size:2.2rem; color:var(--green);}
+  figure{margin:18px auto; max-width:560px;} figure img{width:100%; border:3px solid var(--ink);
+    border-radius:14px; box-shadow:5px 5px 0 rgba(0,0,0,.1);}
+  figcaption{font-family:var(--gaegu); font-weight:700; font-size:1.1rem; color:#777; margin-top:8px;}
+  #top{position:fixed; right:18px; bottom:18px; background:#fff; border:3px solid var(--ink);
+    border-radius:50%; width:54px; height:54px; font-size:1.6rem; box-shadow:3px 3px 0 var(--ink);
+    cursor:pointer; z-index:998; display:none;}
+  footer{background:var(--ink); color:#fff; text-align:center; padding:40px 20px; font-family:var(--gaegu); font-weight:700; font-size:1.2rem;}
+  footer a{color:var(--yellow);}
+  @media(max-width:600px){ #cover h1{font-size:2.1rem} h2{font-size:1.6rem} .big{font-size:4rem} .bub,.narr{font-size:1.2rem} }
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<!-- ===================== COVER ===================== -->
+<section class="scene" id="cover">
+  <div class="inner">
+    <h1>로봇 친구는 할머니를<br>행복하게 할까요? 🦭</h1>
+    <p class="sub">— AI 탐정 <b>게이티드</b>와 떠나는 진짜 과학 모험 —</p>
+    <div class="cast">
+      <span>🧓</span><span>🦭</span><span>🧒</span><span>🕸️</span><span>🤖</span>
+    </div>
+    <p class="narr">수천 권의 연구를 거미줄로 엮어<br>숨은 비밀을 찾아내는 이야기!</p>
+    <a class="btn" href="#s1">📖 읽기 시작!</a>
+    <div class="scroll-hint">⬇️</div>
+  </div>
+</section>
+
+<!-- ===================== 1 ===================== -->
+<section class="scene" id="s1">
+  <div class="inner">
+    <span class="badge">1. 외로운 할머니</span>
+    <div class="big">🧓💭</div>
+    <p class="narr">민지 할머니는 혼자 사세요. 아이들은 멀리 있고, 하루 종일 말 한마디 할 사람이 없을 때가 많아요. 마음이 텅 빈 것 같았죠.</p>
+    <div class="talk"><div class="ava">🧓</div><div class="bub"><span class="who">민지 할머니</span>아이고… 오늘도 너무 조용하구나. 누가 곁에 있어 주면 좋을 텐데…</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>외로움</b></div>
+      <div class="td">곁에 마음을 나눌 사람이 없어서 마음이 쓸쓸하고 허전한 느낌이에요. 어른도, 특히 할머니·할아버지가 많이 느낄 수 있어요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2 ===================== -->
+<section class="scene" id="s2">
+  <div class="inner">
+    <span class="badge">2. 로봇 친구가 왔어요!</span>
+    <div class="big">🦭✨</div>
+    <p class="narr">어느 날, 보송보송한 아기 물범 로봇 <b>'파로'</b>가 할머니 집에 왔어요. 쓰다듬으면 눈을 깜빡이고, 부르면 "뽀옹~" 하고 대답했죠.</p>
+    <div class="talk"><div class="ava">🦭</div><div class="bub"><span class="who">파로</span>뽀옹~ 할머니, 저랑 같이 놀아요!</div></div>
+    <div class="talk right"><div class="ava">🧓</div><div class="bub"><span class="who">민지 할머니</span>어머나, 너 참 귀엽구나! 오랜만에 웃어 보네, 호호.</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>헬스케어 로봇</b></div>
+      <div class="td">사람의 건강과 마음을 돕기 위해 만든 로봇이에요. 파로처럼 곁을 지키며 외로움을 달래 주는 '돌봄 로봇'도 있답니다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3 ===================== -->
+<section class="scene" id="s3">
+  <div class="inner">
+    <span class="badge">3. 어른들의 큰 싸움 ⚡</span>
+    <p class="narr">그런데 과학자 어른들 사이에서 큰 다툼이 벌어졌어요! 똑같은 로봇을 두고 정반대로 말하지 뭐예요.</p>
+    <div class="talk"><div class="ava">👩‍🔬</div><div class="bub"><span class="who">로봇 찬성 박사</span>로봇 친구 덕분에 할머니들이 덜 외롭고 덜 슬퍼졌어요! 좋은 거예요! 😀</div></div>
+    <div class="talk right"><div class="ava">👨‍🔬</div><div class="bub"><span class="who">로봇 걱정 박사</span>아니에요! 로봇이 진짜 사람을 대신하면 더 외로워질 수 있어요. 위험해요! 😟</div></div>
+    <div class="drama">
+      <div class="lab">⚡ 진짜 미스터리!</div>
+      누구 말이 맞을까요? 사실 둘 다 진짜 연구예요. 그래서 더 헷갈렸죠. <b>"로봇은 좋은 걸까, 나쁜 걸까?"</b>
+    </div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>메타분석</b></div>
+      <div class="td">여러 과학 실험 결과를 한곳에 모아 "그래서 결론이 뭐야?"를 따져 보는 방법이에요. 그런데 모아 봐도 의견이 갈렸어요!</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4 ===================== -->
+<section class="scene" id="s4">
+  <div class="inner">
+    <span class="badge">4. 단서가 너무 많아!</span>
+    <div class="big">📚📚📚</div>
+    <p class="narr">답을 찾으려고 도서관에 갔더니… 로봇과 할머니에 관한 연구가 <b>수천 편</b>이나 쌓여 있었어요! 사람이 다 읽으려면 몇 년이 걸릴 거예요. 😵</p>
+    <div class="talk"><div class="ava">🧒</div><div class="bub"><span class="who">꼬마 탐정 루리</span>으악, 이걸 누가 다 읽어요? 단서가 너무 많아서 머리가 빙글빙글~</div></div>
+  </div>
+</section>
+
+<!-- ===================== 5 ===================== -->
+<section class="scene" id="s5">
+  <div class="inner">
+    <span class="badge">5. 거미 사서 '그래피' 등장 🕸️</span>
+    <div class="big">🕷️🕸️</div>
+    <p class="narr">그때 거미 사서 <b>그래피</b>가 나타났어요. 그래피는 모든 연구를 실로 이어서 거대한 <b>'지식 거미줄'</b>을 짰어요. 점은 '낱말', 실은 '서로 어떻게 연결되는지'예요.</p>
+    <div class="talk"><div class="ava">🕷️</div><div class="bub"><span class="who">거미 사서 그래피</span>흩어진 단서도 실로 이으면 그림이 보인단다. 자, 거미줄을 짜 볼까~ 🧵</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>지식그래프 (거미줄 지도)</b></div>
+      <div class="td">낱말을 '점'으로, 점과 점의 관계를 '실(선)'로 그린 거대한 지도예요. 흩어진 지식을 한눈에 보이게 이어 줘요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6 ===================== -->
+<section class="scene" id="s6">
+  <div class="inner">
+    <span class="badge">6. AI가 논문을 읽어요 🤖</span>
+    <div class="big">🤖📄➡️🃏</div>
+    <p class="narr">똑똑한 <b>인공지능(AI)</b>이 논문을 빠르게 읽고, 그 안에서 <b>"무엇이 → 무엇을 → 어떻게 했다"</b> 카드를 쏙쏙 뽑아냈어요. 예를 들면 이런 카드요!</p>
+    <div class="talk"><div class="ava">🤖</div><div class="bub"><span class="who">AI 도우미</span>찾았다! 〈로봇 친구〉 ➡️ 〈외로움〉 을 ⬇️ 줄였대요!</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>인과관계 카드 (원인 → 결과)</b></div>
+      <div class="td">"이것 때문에 → 저렇게 됐다"를 적은 카드예요. 〈로봇〉 → (줄임) → 〈외로움〉 처럼요. 단, 논문에 적힌 말 그대로만 모았어요(지어내기 금지!).</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 7 ===================== -->
+<section class="scene" id="s7">
+  <div class="inner">
+    <span class="badge">7. 중요한 단서가 반짝! ⭐</span>
+    <p class="narr">카드를 거미줄에 모았더니, 실이 잔뜩 모이는 <b>큰 점</b>들이 반짝반짝 빛났어요. <b>'외로움'</b>과 <b>'우울함'</b>이 가장 큰 별이 됐죠. 가장 중요한 비밀이라는 뜻이에요!</p>
+    <div class="row">⭐ 외로움 &nbsp; ⭐ 우울함</div>
+    <div class="talk"><div class="ava">🧒</div><div class="bub"><span class="who">루리</span>우와! 큰 별일수록 더 중요한 단서구나!</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>허브 / 가설</b></div>
+      <div class="td"><b>허브</b>는 실이 가장 많이 모이는 '큰 점'(제일 중요한 낱말)이에요. <b>가설</b>은 "아마 이럴 거야!" 하는 똑똑한 추측이고요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 8 ===================== -->
+<section class="scene" id="s8">
+  <div class="inner">
+    <span class="badge">8. 초록 실 vs 빨강 실 🟢🔴</span>
+    <p class="narr">그런데 거미줄에 <b>다투는 실</b>이 있었어요! 같은 곳을 두고 초록 실과 빨강 실이 반대로 당기고 있었죠.</p>
+    <div class="talk"><div class="ava">🟢</div><div class="bub"><span class="who">초록 실 (도와줄 때)</span>로봇이 사람을 <b>도와주면</b> 외로움이 줄어요! 😊</div></div>
+    <div class="talk right"><div class="ava">🔴</div><div class="bub"><span class="who">빨강 실 (대신할 때)</span>로봇이 사람을 <b>대신하면</b> 더 외로워져요! 😢</div></div>
+    <div class="drama">
+      <div class="lab">⚡ 비밀의 열쇠 발견!</div>
+      어른들이 싸운 이유가 여기 있었어요. 답은 "좋다/나쁘다"가 아니라 <b>"도와주느냐(돕기), 대신하느냐(대신하기)"</b>였던 거예요!
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 9 ===================== -->
+<section class="scene" id="s9">
+  <div class="inner">
+    <span class="badge">9. AI 탐정 '게이티드' 출동! 🤖🔎</span>
+    <div class="big">🤖🔎✨</div>
+    <p class="narr">드디어 주인공, AI 탐정 <b>게이티드</b>가 등장! 게이티드는 거미줄을 통째로 공부해서, <b>아직 아무도 잇지 않은 새 실</b>을 예측할 수 있어요. 숨은 비밀을 찾는 거죠!</p>
+    <div class="talk"><div class="ava">🤖</div><div class="bub"><span class="who">게이티드</span>거미줄을 다 외웠어요! 여기, 아직 아무도 연구 안 한 <b>새로운 단서</b>가 숨어 있을 것 같아요! 🔮</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>링크 예측 (숨은 실 찾기)</b></div>
+      <div class="td">거미줄을 공부한 AI가 "여기랑 여기도 사실 이어질 것 같아!" 하고 <b>아직 없는 실(새 연구 거리)</b>을 미리 맞혀 보는 거예요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 10 ===================== -->
+<section class="scene" id="s10">
+  <div class="inner">
+    <span class="badge">10. 사람이 꼭 확인해요 ✅</span>
+    <div class="big">🧑‍🔬✅🤖</div>
+    <p class="narr">게이티드가 아무리 똑똑해도, 마지막엔 꼭 <b>사람 박사님</b>이 "이 단서 진짜 맞아?" 하고 하나하나 확인해요. AI와 사람이 짝을 이루는 게 가장 안전하거든요!</p>
+    <div class="talk"><div class="ava">🧑‍🔬</div><div class="bub"><span class="who">대현 박사</span>게이티드야 잘했어! 이건 내가 직접 확인해서 진짜인지 도장 쾅 찍어줄게. 🔍✔️</div></div>
+    <div class="term">
+      <div class="tt">🔍 어려운 말 풀이 — <b>사람 검증 (휴먼-인-더-루프)</b></div>
+      <div class="td">AI가 찾은 걸 <b>사람이 꼭 다시 확인</b>하는 거예요. 기계만 믿지 않고, 사람과 AI가 힘을 합쳐 실수를 줄여요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11 ===================== -->
+<section class="scene" id="s11">
+  <div class="inner">
+    <span class="badge">11. 우리가 진짜 해봤어요! 🎉</span>
+    <p class="narr">이건 상상 이야기만이 아니에요. 진짜 컴퓨터로 해봤답니다!</p>
+    <div class="real">
+      <div class="lab">✅ 진짜 실험 결과</div>
+      <p>📥 논문 <span class="num">732</span>편을 모았고요,<br>
+      🔎 그중 진짜 관련된 <span class="num">294</span>편을 AI가 골라냈어요.<br>
+      🕸️ 그리고 그 논문들로 진짜 '지식 거미줄'을 짜는 중이에요!</p>
+    </div>
+    <figure>
+      <img src="kg.png" alt="로봇과 할머니 마음에 관한 지식 거미줄 그림">
+      <figcaption>🕸️ 과학자들이 그린 진짜 '지식 거미줄' (초록=도와줌, 빨강=대신함)</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== 12 ===================== -->
+<section class="scene" id="s12">
+  <div class="inner">
+    <span class="badge">12. 그래서 정답은? 💛</span>
+    <div class="big">🧓🤝🦭</div>
+    <p class="narr">로봇 친구는 사람을 <b>대신하는 게 아니라 도와줄 때</b> 할머니를 가장 행복하게 해요. 로봇도 좋지만, 가족과 친구의 따뜻한 손길이 가장 소중하다는 걸 잊지 말아요!</p>
+    <div class="talk"><div class="ava">🧓</div><div class="bub"><span class="who">민지 할머니</span>파로도 좋지만… 너희가 와줘서 제일 행복하단다. 고맙구나! 💛</div></div>
+    <div class="talk right"><div class="ava">🧒</div><div class="bub"><span class="who">루리</span>로봇은 돕는 친구! 진짜 친구는 우리! 비밀을 다 풀었어요! 🎉</div></div>
+  </div>
+</section>
+
+<!-- ===================== 자료실 ===================== -->
+<section class="scene" id="res">
+  <div class="inner">
+    <span class="badge">📦 자료실 — 더 알고 싶은 친구에게</span>
+    <h2>진짜 논문과 프로그램 보기</h2>
+
+    <div class="card">
+      <h3>📄 우리 연구 논문 (구글 드라이브)</h3>
+      <span class="pill">논문</span>
+      <a href="https://drive.google.com/file/d/1HWS7YwvUZXm5_IrvOf5-hulu78WWMnvF/view" target="_blank" rel="noopener">▶ 논문 PDF로 보기</a><br>
+      <a href="https://drive.google.com/file/d/1hskH6rOup2yIPE15nVzj3DqftQ66yS4l/view" target="_blank" rel="noopener">▶ 논문 워드(DOCX)로 보기</a><br>
+      <a href="https://drive.google.com/file/d/1XdDWEJRI2Po3Tx6UMnWj6eDOQiqJtCk7/view" target="_blank" rel="noopener">▶ 논문 한글(HWPX)로 보기</a><br>
+      <a href="https://drive.google.com/drive/folders/1PFdf9DbBtY88Oy8Vwobaw205BbbO5ZRz" target="_blank" rel="noopener">📁 GenAIBiC 전체 자료 폴더 (구글 드라이브)</a>
+    </div>
+
+    <div class="card">
+      <h3>💻 진짜 프로그램 (코드) 보기</h3>
+      <span class="pill" style="background:#5fb0ff">코드</span>
+      <a href="https://github.com/sdkparkforbi/robot-friend-storybook" target="_blank" rel="noopener">▶ GitHub 저장소 (Step 1~4 노트북 모두 있어요)</a><br>
+      <span style="font-family:var(--gaegu);font-weight:700;color:#777;">Step1 논문수집 · Step2 AI 골라내기 · Step3 거미줄 만들기 · Step4 게이티드 탐정</span>
+    </div>
+
+    <div class="card">
+      <h3>🔬 원래 과학 논문 (전 세계 진짜 연구)</h3>
+      <span class="pill" style="background:#b692ff">출처</span>
+      <a href="https://doi.org/10.1016/j.jamda.2024.02.017" target="_blank" rel="noopener">▶ 로봇이 우울·외로움을 줄였다 (메타분석, 2024)</a><br>
+      <a href="https://doi.org/10.1093/geront/gnaf219" target="_blank" rel="noopener">▶ 로봇과 외로움 (메타분석, 2025)</a><br>
+      <a href="https://doi.org/10.1016/j.jamda.2015.05.002" target="_blank" rel="noopener">▶ 물범 로봇 파로(PARO) 실험 (2015)</a><br>
+      <a href="https://doi.org/10.3389/fpsyg.2023.1106633" target="_blank" rel="noopener">▶ 로봇 친구의 좋은 점과 걱정되는 점 (2023)</a>
+    </div>
+    <p class="narr" style="text-align:center;margin-top:20px;">⬆️ 어른과 함께 보면 더 좋아요!</p>
+  </div>
+</section>
+
+<footer>
+  🦭 「로봇 친구는 할머니를 행복하게 할까?」<br>
+  AI 헬스케어 융합 연구 · 어린이 과학 그림책 · 2026<br>
+  <span style="font-size:.95rem;opacity:.85;">만든 이야기의 과학은 모두 진짜 논문(DOI 확인 완료)에 바탕했어요.</span>
+</footer>
+
+<div id="top" onclick="scrollTo({top:0,behavior:'smooth'})">⬆️</div>
+
+<script>
+  const bar=document.getElementById('bar'), top=document.getElementById('top');
+  addEventListener('scroll',()=>{
+    const h=document.documentElement, sc=h.scrollTop/(h.scrollHeight-h.clientHeight);
+    bar.style.width=(sc*100)+'%';
+    top.style.display=h.scrollTop>600?'block':'none';
+  });
+</script>
+</body>
+</html>
